@@ -1,0 +1,16 @@
+# outputs
+structdebate_raw/
+ranking_outputs/
+eval_outputs/
+figs/
+*.parquet
+*.jsonl
+*.pkl
+
+# env
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.ipynb_checkpoints/
