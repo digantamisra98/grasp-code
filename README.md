@@ -121,11 +121,14 @@ Then run all cells top-to-bottom. The notebook reproduces all figures and quanti
 ## Citation
 
 ```bibtex
-@misc{misra2026grasp,
-  title  = {GRASP: Deterministic Argument Ranking in Interaction Graphs},
-  author = {Misra, Diganta and Orvieto, Antonio and Abebe, Rediet and Cevher, Volkan},
-  year   = {2026},
-  url    = {https://digantamisra98.github.io/grasp/}
+@misc{misra2026graspdeterministicargumentranking,
+      title={GRASP: Deterministic argument ranking in interaction graphs}, 
+      author={Diganta Misra and Antonio Orvieto and Rediet Abebe and Volkan Cevher},
+      year={2026},
+      eprint={2605.19141},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2605.19141}, 
 }
 ```
 
